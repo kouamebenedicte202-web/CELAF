@@ -1,0 +1,198 @@
+@use "../abstracts/mixins" as *;
+
+/** ===== Input Fields ===== **/
+label {
+    display: inline-block;
+    cursor: pointer;
+    font: {
+        family: var(--bodyFont);
+        size: 16px;
+        weight: 500;
+    }
+    line-height: 1.2;
+    color: var(--titleColor);
+    margin: 0 0 10px;
+}
+
+::placeholder {
+    color: inherit;
+    opacity: 1;
+    font-size: inherit;
+}
+
+input,
+select,
+optgroup,
+textarea {
+    display: block;
+    width: 100%;
+    height: 55px;
+    padding: 0 25px;
+    color: var(--bodyColor);
+    font: {
+        family: var(--bodyFont);
+        size: 16px;
+        weight: 400;
+    }
+    transition: 0.3s;
+    background-color: var(--whiteColor);
+    border: 1px solid var(--borderColor);
+    border-radius: 7px;
+
+    &:focus {
+        border-color: var(--primaryColor);
+        color: var(--titleColor);
+    }
+}
+
+textarea {
+    height: 140px;
+    padding-top: 25px;
+}
+
+select {
+    word-wrap: normal;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 140 140' width='14' height='14' xmlns='http://www.w3.org/2000/svg'><g><path d='m121.3,34.6c-1.6-1.6-4.2-1.6-5.8,0l-51,51.1-51.1-51.1c-1.6-1.6-4.2-1.6-5.8,0-1.6,1.6-1.6,4.2 0,5.8l53.9,53.9c0.8,0.8 1.8,1.2 2.9,1.2 1,0 2.1-0.4 2.9-1.2l53.9-53.9c1.7-1.6 1.7-4.2 0.1-5.8z' fill='dark'/></g></svg>");
+    background-position: right 20px top 50% !important;
+    background-repeat: no-repeat !important;
+
+    &::-ms-expand {
+        display: none;
+    }
+
+    &:focus {
+        outline: transparent;
+    }
+
+    option {
+        line-height: 1.8;
+        padding: 5px 10px;
+    }
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 0;
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+    background-color: var(--secondaryColor);
+    vertical-align: middle;
+}
+
+input[type="color"] {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    padding: 2px;
+    border-radius: 7px;
+    vertical-align: middle;
+}
+
+input[type="range"] {
+    height: auto;
+    padding: 0;
+}
+
+input[type="file"] {
+    height: auto;
+    padding: 0;
+    background-color: transparent;
+    border-radius: 0;
+}
+
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+    height: auto;
+}
+
+[type="search"] {
+    outline-offset: -2px;
+    -webkit-appearance: none;
+
+    &::-ms-clear {
+        display: none;
+        width: 0;
+        height: 0;
+    }
+
+    &::-ms-reveal {
+        display: none;
+        width: 0;
+        height: 0;
+    }
+}
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/** ===== Submit Buttons ===== **/
+[role="button"] {
+  cursor: pointer;
+}
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+    -webkit-appearance: button;
+}
+
+button:not(:disabled),
+[type="button"]:not(:disabled),
+[type="reset"]:not(:disabled),
+[type="submit"]:not(:disabled) {
+    cursor: pointer;
+}
+
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+    padding: 0;
+    border-style: none;
+}
+
+input[type="reset"],
+input[type="submit"],
+button {
+    width: auto;
+    height: auto;
+    padding: 15px 35px;
+    font: {
+        family: var(--bodyFont);
+        size: 16px;
+        weight: 600;
+    }
+    line-height: 1.25;
+    text-transform: capitalize;
+    text-decoration: none;
+    color: var(--primaryFgColor);
+    background-color: var(--primaryColor);
+    border: none;
+    border-radius: 7px;
+    transition: 0.3s;
+
+    &:hover {
+        color: var(--secondaryFgColor);
+        background-color: var(--secondaryColor);
+    }
+
+    &:focus {
+        outline: none;
+        box-shadow: none;
+    }
+}

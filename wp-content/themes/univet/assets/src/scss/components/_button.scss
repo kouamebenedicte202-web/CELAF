@@ -1,0 +1,24 @@
+@use "../abstracts/mixins" as *;
+
+.univet-button {
+    position: relative;
+    z-index: 1;
+    font: {
+        size: 16px;
+        weight: 600;
+    }
+    line-height: 1.25;
+    text-transform: capitalize;
+    padding: 15px 30px;
+    color: var(--primaryFgColor);
+    background-color: var(--primaryColor);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 8px;
+
+    &:hover {
+        color: var(--secondaryFgColor);
+        background-color: var(--secondaryColor);
+    }
+}

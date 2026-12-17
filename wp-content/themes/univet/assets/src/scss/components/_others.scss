@@ -1,0 +1,25 @@
+@use "../abstracts/mixins" as *;
+
+/** ===== Others ===== **/
+.mfp-iframe-holder {
+    .mfp-close{
+        height: 40px;
+        width: 40px;
+        text-align: center;
+        padding: 0;
+        background: rgb(143, 13, 13);
+        top: -50px;
+        right: 0;
+    }
+}
+
+.rev-video a{
+	height: 80px;
+	width: 80px;
+	border: 1px solid #ffffff4a;
+	text-align: center;
+	line-height: 80px;
+	border-radius: 50%;
+	backdrop-filter: blur(3px);
+	color: #fff
+}

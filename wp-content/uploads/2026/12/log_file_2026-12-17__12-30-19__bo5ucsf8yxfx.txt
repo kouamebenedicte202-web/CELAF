@@ -1,0 +1,29 @@
+
+---Downloaded files---
+The import files for: Red One University were successfully downloaded!
+Initial max execution time = 300
+Files info:
+Site URL = http://localhost/celaf
+Data file = wp-content/uploads/2026/12/demo-content-import-file_2026-12-17__12-30-19.xml
+Widget file = wp-content/uploads/2026/12/demo-widgets-import-file_2026-12-17__12-30-19.json
+Customizer file = wp-content/uploads/2026/12/demo-customizer-import-file_2026-12-17__12-30-19.dat
+Redux files:
+not defined!
+
+---ocdi/before_widgets_import---
+
+
+---Importing widgets---
+Primary Sidebar : 
+
+Rechercher - Search - Imported
+Catégories - No Title - Imported
+RS Recent Post Widget - No Title - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+

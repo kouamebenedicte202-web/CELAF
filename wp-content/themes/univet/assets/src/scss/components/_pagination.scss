@@ -1,0 +1,81 @@
+@use "../abstracts/mixins" as *;
+
+/** ===== Pagination ===== **/
+.univet-pagination,
+.woocommerce-pagination {
+    padding-top: 20px;
+    
+    .nav-links {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .page-numbers {
+        @include createBox(45px, 45px, false);
+        padding: 0;
+        color: var(--titleColor);
+        font: {
+            size: 14px;
+            weight: 600
+        }
+        border: 1px solid var(--borderColor);
+        background-color: var(--whiteColor);
+        border-radius: 5px;
+        transition: 0.3s;
+
+        &.current,
+        &:not(.dots):hover {
+            color: var(--primaryFgColor);
+            background-color: var(--primaryColor);
+            border-color: var(--primaryColor);
+        }
+    }
+}
+
+.page-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    line-height: 1;
+    clear: both;
+
+    .page-links-title {
+        color: var(--titleColor);
+        font-weight: 500;
+        margin-right: 5px;
+    }
+
+    .post-page-numbers {
+        @include createBox(45px, 45px, false);
+        padding: 0;
+        color: var(--titleColor);
+        font: {
+            size: 14px;
+            weight: 600
+        }
+        border: 1px solid var(--borderColor);
+        background-color: var(--whiteColor);
+        border-radius: 5px;
+        transition: 0.3s;
+
+        &.current,
+        &:not(.dots):hover {
+            color: var(--primaryFgColor);
+            background-color: var(--primaryColor);
+            border-color: var(--primaryColor);
+        }
+    }
+}
+
+.woocommerce-pagination {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.widget-pagination {
+    margin-top: 45px;
+}

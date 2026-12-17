@@ -1,0 +1,32 @@
+// Base Style
+@use "abstracts/variables";
+@use "abstracts/mixins";
+
+.rtl {
+    select {
+        background-position: left 20px top 50% !important;
+    }
+
+    .univet-container {
+        &.has-sidebar {
+            flex-direction: row-reverse;
+
+            &.left-sidebar {
+                flex-direction: row;
+            }
+        }
+    }
+
+    &.woocommerce-checkout {
+        #customer_details .col-1,
+        #customer_details .col-2 {
+            float: right;
+        }
+    }
+
+    &.woocommerce-account {
+        .woocommerce-MyAccount-navigation {
+            float: right;
+        }
+    }
+}

@@ -1,0 +1,57 @@
+@use "../abstracts/mixins" as *;
+
+/** ===== Header  ===== **/
+.univet-site-header {
+    position: relative;
+    z-index: 9999;
+
+    .univet-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 0;
+        padding-bottom: 0;
+        min-height: 90px;
+        gap: 30px;
+    }
+
+    .primary-menu {
+        & > .menu-item {
+            &:first-child {
+                &,
+                & > .menu-item-link {
+                    padding-left: 0;
+                }
+            }
+
+            &:last-child {
+                &,
+                & > .menu-item-link {
+                    padding-right: 0;
+                }
+            }
+        }
+    }
+
+    .rstb-nav-menu {
+        @include respond-below(xl) {
+            margin-left: auto;
+        }
+    }
+
+    .univet-button {
+        flex-shrink: 0;
+    }
+
+    .no-menu-notice {
+        font-weight: 500;
+        color: var(--titleColor);
+        font-size: 14px;
+    }
+
+    .mobile-panel-content {
+        .univet-button {
+            margin-top: auto;
+        }
+    }
+}

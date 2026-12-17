@@ -1,0 +1,235 @@
+@use "../abstracts/mixins" as *;
+
+/** ===== Common ===== **/
+:root {
+    --bodyFont: "Inter", sans-serif;
+    --titleFont: "Bitter", serif;
+    --transition: all 0.3s ease-in-out;
+    --whiteColor: #ffffff;
+    --primaryColor: #003A65;
+    --primaryFgColor: #ffffff;
+    --secondaryColor: #FDC72F;
+    --secondaryFgColor: #051435;
+    --bodyColor: #4C4C4C;
+    --titleColor: #051435;
+    --borderColor: #E4E4E4;
+    --shadeColor: #F6F4EE;
+    --rs-container-width: 1300px;
+    --rs-container-gutter: 20px;
+}
+
+body,
+html {
+    max-width: 100%;
+    scrollbar-width: thin;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    color: var(--bodyColor);
+    font: {
+        family: var(--bodyFont);
+        size: 16px;
+        weight: 400;
+    }
+    line-height: 1.65;
+    overflow-x: hidden;
+    word-wrap: break-word;
+    background-color: var(--shadeColor);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font: {
+        family: var(--titleFont);
+        weight: 600;
+    }
+    line-height: 1.25;
+    color: var(--titleColor);
+    margin: 0 0 20px;
+
+    a,
+    a:hover {
+        color: inherit;
+    }
+}
+
+@include respond-above(lg) {
+    h1 {
+        font-size: 58px;
+    }
+
+    h2 {
+        font-size: 48px;
+    }
+
+    h3 {
+        font-size: 30px;
+    }
+
+    h4 {
+        font-size: 24px;
+    }
+
+    h5 {
+        font-size: 20px;
+    }
+
+    h6 {
+        font-size: 18px;
+    }
+}
+
+@include respond-between(md, lg) {
+    h1 {
+        font-size: 44px;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    h3 {
+        font-size: 27px;
+    }
+
+    h4 {
+        font-size: 22px;
+    }
+
+    h5 {
+        font-size: 18px;
+    }
+
+    h6 {
+        font-size: 16px;
+    }
+}
+
+@include respond-below(md) {
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    h4 {
+        font-size: 20px;
+    }
+
+    h5 {
+        font-size: 18px;
+    }
+
+    h6 {
+        font-size: 16px;
+    }
+}
+
+p {
+    margin: 0 0 20px;
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+.elementor-heading-title {
+    line-height: 1.25;
+}
+
+p.elementor-heading-title {
+    line-height: 1.85;
+}
+
+/*===== Layout =====*/
+.univet-container {
+    display: block;
+    width: 100%;
+    margin: auto;
+    padding: 120px var(--rs-container-gutter);
+    max-width: calc(var(--rs-container-width) + var(--rs-container-gutter));
+
+    @include respond-below(md) {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    &.container-elementor {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    &.has-sidebar {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: flex-start;
+        gap: 30px;
+
+        @include respond-below(lg) {
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        @include respond-below(md) {
+            padding: 80px 20px;
+        }
+
+        .content-area {
+            width: 67%;
+
+            @include respond-below(lg) {
+                width: 100%;
+            }
+        }
+
+        .sidebar-area {
+            width: 33%;
+            position: sticky;
+            top: 100px;
+
+            @include respond-below(lg) {
+                width: 100%;
+            }
+        }
+
+        &.left-sidebar {
+            flex-direction: row-reverse;
+        }
+    }
+}
+
+.clearfix {
+    &::before {
+        content: "";
+        display: table;
+    }
+
+    &::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+}
+
+.univet-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.rs-image-radius-sm,
+.rs-image-radius-sm img {
+    border-radius: 12px;
+}

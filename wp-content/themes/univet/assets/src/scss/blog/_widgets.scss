@@ -1,0 +1,565 @@
+@use "../abstracts/mixins" as *;
+
+/** ===== Widget ===== **/
+.widget {
+    padding: 36px 40px 40px;
+    border-radius: 12px;
+    background-color: var(--whiteColor);
+
+    @include respond-below(xl) {
+        padding: 30px;
+    }
+    @include respond-below(lg) {
+        padding: 20px;
+    }
+
+    &:not(:last-child) {
+        margin-bottom: 30px;
+    }
+
+    &.widget_block ul,
+    &.widget_block ol,
+    ul,
+    ol {
+        padding: 0;
+        list-style: none;
+        margin: 0;
+
+        li {
+            margin: 0;
+        }
+    }
+
+    .widget-title {
+        position: relative;
+        font-size: 22px;
+        line-height: 1.2;
+        text-transform: capitalize;
+        margin: 0 0 30px;
+        padding: 0 0 15px;
+
+        &::before,
+        &::after {
+            position: absolute;
+            content: '';
+            bottom: 0;
+            height: 2px;
+        }
+
+        &::before {
+            inset-inline-start: 0;
+            width: 20px;
+            background: var(--titleColor);
+        }
+
+        &::after {
+            inset-inline-start: 28px;
+            width: 60px;
+            background: var(--secondaryColor);
+        }
+    }
+
+    &.widget_search {
+        form {
+            position: relative;
+
+            &:focus {
+                border-color: var(--primaryColor);
+            }
+        }
+
+        input {
+            background-color: var(--whiteColor);
+            padding: 0 16px;
+            font-size: 14px;
+            font-weight: 500;
+            height: 60px;
+
+            &:focus {
+                border-color: var(--secondaryColor);
+            }
+        }
+
+        input[type=submit],
+        button[type=submit] {
+            padding: 0;
+            color: var(--secondaryColor);
+            background-color: transparent;
+            position: absolute;
+            top: 50%;
+            inset-inline-end: 25px;
+            transform: translateY(-50%);
+            font-size: 20px;
+            width: auto;
+            height: auto;
+
+            &:hover {
+                color: var(--primaryColor);
+            }
+        }
+    }
+
+    &.widget_calendar {
+        caption {
+            font: {
+                size: 15px;
+                weight: 600;
+            }
+            line-height: 1.2;
+            color: var(--primaryFgColor);
+            background-color: var(--primaryColor);
+            text-align: center;
+            margin: 0;
+            padding: 12px;
+        }
+
+        table {
+            margin: 0 0 15px;
+            text-align: center;
+
+            td {
+                &#today {
+                    color: var(--primaryFgColor);
+                    background-color: var(--primaryColor);
+
+                    a {
+                        color: var(--primaryFgColor);
+                    }
+                }
+            }
+        }
+
+        a {
+            color: var(--primaryColor);
+        }
+
+        .wp-calendar-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font: {
+                size: 15px;
+                weight: 600;
+            }
+
+            a {
+                color: var(--titleColor);
+
+                &:hover {
+                    color: var(--primaryColor);
+                }
+            }
+        }
+    }
+
+    &.widget_block .wp-block-categories,
+    &.widget_block .wp-block-archives,
+    &.widget_categories,
+    &.widget_archive {
+        li {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            text-transform: capitalize;
+            line-height: 1.2;
+            border-bottom: 1px solid var(--borderColor);
+            padding-bottom: 16px;
+            transition: 0.3s;
+
+            &:last-child {
+                border-bottom: 0;
+                padding-bottom: 0;
+            }
+
+            &:not(:last-child) {
+                margin-bottom: 16px;
+            }
+
+            .children {
+                margin-top: 20px;
+                padding-left: 15px;
+                width: 100%;
+                flex: 0 0 100%;
+            }
+
+            &,
+            a {
+                color: var(--titleColor);
+            }
+
+            a {
+                position: relative;
+                max-width: calc(100% - 30px);
+                transition: 0.3s;
+
+                &:hover {
+                    color: var(--secondaryColor);
+                    padding-left: 5px;
+                }
+            }
+        }
+    }
+
+    &.widget_block .wp-block-latest-posts,
+    &.widget_pages,
+    &.widget_meta,
+    &.widget_nav_menu,
+    &.widget_recent_entries {
+        li {
+            &:not(:last-child) {
+                margin-bottom: 10px;
+            }
+
+            .children,
+            .sub-menu {
+                margin-top: 10px;
+                padding-left: 15px;
+            }
+
+            a {
+                font-size: 16px;
+                color: var(--titleColor);
+                line-height: 1.4;
+                position: relative;
+
+                &:hover {
+                    color: var(--primaryColor);
+                    padding-left: 5px;
+                }
+            }
+        }
+    }
+
+    &.widget_block .wp-block-latest-comments,
+    &.widget_recent_comments {
+        li {
+            &:not(:last-child) {
+                margin-bottom: 10px;
+            }
+
+            a {
+                color: var(--titleColor);
+                font: {
+                    size: 16px;
+                    weight: 600;
+                }
+                line-height: 1.8;
+
+                &:hover {
+                    color: var(--primaryColor);
+                }
+            }
+        }
+    }
+
+    &.widget_rss {
+        .rss-widget-title {
+            color: var(--titleColor);
+        }
+
+        li {
+            &:not(:last-child) {
+                margin-bottom: 20px;
+            }
+
+            a.rsswidget {
+                font: {
+                    size: 16px;
+                    weight: 600;
+                }
+                display: block;
+                color: var(--titleColor);
+                margin-bottom: 5px;
+                line-height: 1.4;
+
+                &:hover {
+                    color: var(--primaryColor);
+                }
+            }
+
+            span.rss-date,
+            cite {
+                display: block;
+                font-size: 14px;
+                margin-bottom: 5px;
+                font-weight: 600;
+            }
+
+            cite {
+                margin-top: 10px;
+                margin-bottom: 0;
+                display: block;
+                color: var(--titleColor);
+                font-style: normal;
+            }
+
+            .rssSummary {
+                font-size: 15px;
+            }
+        }
+    }
+
+    .wp-block-rss__item {
+        &:not(:last-child) {
+            margin-bottom: 20px;
+        }
+
+        .wp-block-rss__item-title a {
+            font: {
+                size: 18px;
+                weight: 500;
+            }
+            display: block;
+            color: var(--titleColor);
+            margin-bottom: 5px;
+            line-height: 1.4;
+
+            &:hover {
+                color: var(--primaryColor);
+            }
+        }
+
+        .wp-block-rss__item-publish-date {
+            display: block;
+            font-size: 14px;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .wp-block-rss__item-author {
+            margin-bottom: 15px;
+            display: block;
+            color: var(--titleColor);
+        }
+    }
+
+    &.widget_text {
+        font-size: 15px;
+    }
+
+    &.widget_tag_cloud {
+        .tagcloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+
+            a {
+                font-size: 15px !important;
+                text-transform: capitalize;
+                line-height: 1;
+                padding: 10px 20px;
+                transition: 0.3s;
+                color: var(--bodyColor);
+                border: 1px solid var(--bodyColor);
+                border-radius: 7px;
+
+                &:hover {
+                    color: var(--primaryFgColor);
+                    background-color: var(--primaryColor);
+                    border-color: var(--primaryColor);
+                }
+            }
+        }
+    }
+
+    .blocks-gallery-grid .blocks-gallery-image,
+    .blocks-gallery-grid .blocks-gallery-item,
+    .wp-block-gallery .blocks-gallery-image,
+    .wp-block-gallery .blocks-gallery-item {
+        margin: 0 1em 1em 0;
+    }
+
+    .blocks-gallery-grid .blocks-gallery-image:last-child,
+    .blocks-gallery-grid .blocks-gallery-item:last-child,
+    .wp-block-gallery .blocks-gallery-image:last-child,
+    .wp-block-gallery .blocks-gallery-item:last-child {
+        margin-right: 0;
+    }
+
+    .gallery {
+        margin-bottom: 0;
+    }
+
+    &.widget_block.widget_search {
+        form {
+            border: none;
+        }
+
+        .wp-block-search__label {
+            font: {
+                size: 16px;
+                weight: 500;
+            }
+            color: var(--titleColor);
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .wp-block-search__input {
+            padding: 0 30px;
+            height: 60px;
+            border: 1px solid transparent;
+            background-color: var(--shadeColor);
+
+            &:focus {
+                border-color: var(--borderColor);
+            }
+        }
+
+        .wp-block-search__button {
+            min-width: 90px;
+            height: 60px;
+            position: static;
+            font-size: 14px;
+            padding: 0;
+            transform: translateX(0);
+            border: 1px solid var(--bodyColor);
+            color: var(--primaryFgColor);
+            background-color: var(--primaryColor);
+
+            &:hover {
+                color: var(--secondaryFgColor);
+                background-color: var(--secondaryColor);
+                border-color: var(--secondaryColor);
+            }
+        }
+
+        .wp-block-search__button-inside {
+            .wp-block-search__inside-wrapper {
+                border-color: var(--borderColor);
+            }
+
+            .wp-block-search__button {
+                margin: 0;
+                min-width: 60px;
+            }
+        }
+    }
+
+    &.widget_block {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-size: 22px;
+            margin: 0 0 25px;
+        }
+
+        .wp-block-group {
+            padding: 0;
+            margin: 0;
+        }
+
+        &.widget_recent_entries {
+            .wp-block-latest-posts__post-title {
+                font-weight: 600;
+                color: var(--titleColor);
+            }
+
+            .wp-block-latest-comments__comment-date {
+                font-weight: 500;
+            }
+        }
+    }
+
+    &.rs-recent-widget {
+        .recent-post-widget {
+            .post-item {
+                display: flex;
+                gap: 0;
+                padding-bottom: 18px;
+                margin-bottom: 18px;
+                border-bottom: 1px solid var(--borderColor);
+
+                @include respond-below(sm) {
+                    flex-direction: column;
+                }
+
+                &:last-child {
+                    padding-bottom: 0;
+                    margin-bottom: 0;
+                    border-bottom: 0;
+                }
+
+                a {
+                    display: inline-block;
+                    margin-inline-end: 16px;
+
+                    @include respond-below(sm) {
+                        margin-inline-end: 0;
+                        margin-bottom: 10px;
+                    }
+
+                    img {
+                        height: 80px;
+                        width: 80px;
+                        min-width: 80px;
+                        border-radius: 6px;
+                        object-fit: cover;
+                        object-position: center;
+                    }
+                }
+
+                .post-content {
+                    .post-meta {
+                        margin-bottom: 3px;
+                        color: var(--bodyColor);
+                        font-size: 15px;
+
+                        i {
+                            color: var(--secondaryColor);
+                            font-size: 18px;
+                            margin-inline-end: 4px;
+                        }
+                    }
+
+                    .post-title {
+                        font-size: 16px;
+                        font-weight: 600;
+                        line-height: 24px;
+                        margin-bottom: 0;
+
+                        &:hover {
+                            color: var(--secondaryColor);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    &.rs-social-icons {
+        .social-icons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+
+            li {
+                margin: 0;
+            }
+
+            a {
+                width: 40px;
+                height: 40px;
+                background-color: transparent;
+                border: 1px solid var(--borderColor);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 16px;
+
+                &:hover {
+                    color: var(--primaryFgColor);
+                    background-color: var(--primaryColor);
+                    border-color: var(--primaryColor);
+                }
+            }
+        }
+    }
+}

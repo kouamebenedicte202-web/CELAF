@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wpml-config>
+    <theme-mods>
+        <key name="univet_header_btn_text"/>
+        <key name="univet_copyright_text"/>
+        <key name="univet_archive_read_more"/>
+        <key name="univet_404_title"/>
+        <key name="univet_404_subtitle"/>
+        <key name="univet_404_message"/>
+        <key name="univet_404_button_text"/>
+    </theme-mods>
+</wpml-config>

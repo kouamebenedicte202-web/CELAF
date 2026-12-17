@@ -1,0 +1,42 @@
+@use "../abstracts/mixins" as *;
+
+/** ===== Page Title ===== **/
+.univet-page-title {
+    text-align: center;
+    padding: 120px 0;
+    background-color: var(--secondaryColor);
+
+    .univet-container {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .page-title {
+        color: var(--secondaryFgColor);
+        margin: 0;
+    }
+
+    .breadcrumb-wrap {
+        font-size: 18px;
+        margin-top: 25px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0 15px;
+
+        &,
+        a {
+            color: var(--secondaryFgColor);
+        }
+    }
+
+    .rstb-post-meta {
+        justify-content: center;
+        margin-top: 25px;
+        
+        a {
+            color: var(--secondaryFgColor);
+        }
+    }
+}

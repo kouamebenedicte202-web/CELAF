@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wpml-config>
+
+    <custom-types>
+        <custom-type translate="1">alumni</custom-type>
+        <custom-type translate="1">career</custom-type>
+        <custom-type translate="1">department</custom-type>
+        <custom-type translate="1">event</custom-type>
+        <custom-type translate="1">faculty</custom-type>
+        <custom-type translate="1">faculty_member</custom-type>
+        <custom-type translate="1">notice</custom-type>
+        <custom-type translate="1">program</custom-type>
+        <custom-type translate="1">research</custom-type>
+    </custom-types>
+
+    <taxonomies>
+        <taxonomy translate="1">alumni-category</taxonomy>
+        <taxonomy translate="1">career-category</taxonomy>
+        <taxonomy translate="1">event-category</taxonomy>
+        <taxonomy translate="1">faculty_role</taxonomy>
+        <taxonomy translate="1">notice-category</taxonomy>
+        <taxonomy translate="1">program-level</taxonomy>
+        <taxonomy translate="1">research-category</taxonomy>
+    </taxonomies>
+
+    <custom-fields>
+        <custom-field action="translate">rs_key_features</custom-field>
+        <custom-field action="translate">rs_member_designation</custom-field>
+        <custom-field action="translate">rs_research_label</custom-field>
+        <custom-field action="translate">rs_alumni_designation</custom-field>
+    </custom-fields>
+
+    <elementor-widgets>
+        <widget name="rs-heading">
+            <fields>
+                <field type="Line">subtitle</field>
+                <field type="Area">title</field>
+                <field type="Area">content</field>
+            </fields>
+        </widget>
+        <widget name="rs-button">
+            <fields>
+                <field type="Line">trait_btn_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-feature-list">
+            <fields>
+                <field type="Line">feature_title</field>
+                <field type="Area">feature_text</field>
+            </fields>
+            <fields-in-item items_of="features_list">
+                <field type="Line">text</field>
+                <field type="URL">feature_list_link>url</field>
+            </fields-in-item>
+        </widget>
+        <widget name="rs-iconbox">
+            <fields>
+                <field type="Line">title</field>
+                <field type="Area">text</field>
+            </fields>
+        </widget>
+        <widget name="rs-divider">
+            <fields>
+                <field type="Line">divider_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-notice">
+            <fields>
+                <field type="Line">heading_text</field>
+                <field type="Area">no_notice_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-programs">
+            <fields>
+                <field type="Line">trait_btn_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-programs-directory">
+            <fields>
+                <field type="Line">ellipsis_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-academic-card">
+            <fields>
+                <field type="Line">trait_btn_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-academic-filter">
+            <fields>
+                <field type="Line">filter_sidebar_title</field>
+                <field type="Line">criteria_faculties_title</field>
+                <field type="Line">criteria_departments_title</field>
+                <field type="Line">criteria_levels_title</field>
+                <field type="Line">criteria_show_more_text</field>
+                <field type="Line">criteria_show_less_text</field>
+                <field type="Line">filter_reset_btn_text</field>
+                <field type="Line">filter_area_title</field>
+                <field type="Area">filter_result_text</field>
+                <field type="Area">no_result_text</field>
+                <field type="Line">criteria_search_placeholder</field>
+                <field type="Line">load_more_btn_text</field>
+                <field type="Line">trait_btn_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-research">
+            <fields>
+                <field type="Line">trait_btn_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-events">
+            <fields>
+                <field type="Line">read_more_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-faculty-members">
+            <fields-in-item items_of="repeater_members">
+                <field type="Line">name</field>
+                <field type="Line">designation</field>
+            </fields-in-item>
+        </widget>
+        <widget name="rs-alumni">
+            <fields>
+                <field type="Line">trait_btn_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-blog-posts">
+            <fields>
+                <field type="Line">read_more_text</field>
+            </fields>
+        </widget>
+        <widget name="rs-social-icons">
+            <fields-in-item items_of="social_list">
+                <field type="Line">social_text</field>
+            </fields-in-item>
+        </widget>
+        <widget name="rs-video">
+            <fields>
+                <field type="Line">selected_text</field>
+                <field type="Area">description</field>
+            </fields>
+        </widget>
+        <widget name="rs-counter">
+            <fields>
+                <field type="Line">title</field>
+            </fields>
+        </widget>
+        <widget name="rs-testimonial-slider">
+            <fields-in-item items_of="testi_list">
+                <field type="Line">name</field>
+                <field type="Line">designation</field>
+                <field type="Line">title</field>
+                <field type="Area">description</field>
+            </fields-in-item>
+        </widget>
+        <widget name="rs-service-list">
+            <fields-in-item items_of="services_list">
+                <field type="Line">title</field>
+                <field type="Line">subinfo</field>
+                <field type="Area">description</field>
+            </fields-in-item>
+            <fields-in-item items_of="services_list_style3">
+                <field type="Line">title_style3</field>
+            </fields-in-item>
+        </widget>
+        <widget name="rs-gsap-marquee-slider">
+            <fields-in-item items_of="image_list">
+                <field type="Line">logo_marquee_text</field>
+            </fields-in-item>
+        </widget>
+    </elementor-widgets>
+</wpml-config>

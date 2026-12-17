@@ -1,0 +1,1442 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Univet\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-27 11:48+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.1; wp-6.9; php-8.4.4\n"
+"X-Domain: univet"
+
+#: includes/customizer/class-customizer.php:260
+msgid "1320"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1430
+#: template-parts/content/content-404.php:12
+msgid "404"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:232
+msgid "404 Page"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:136
+msgid "Activate License"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:239
+msgid "Activate Now!"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:152
+msgid "Active"
+msgstr ""
+
+#: includes/classes/class-theme-setup.php:80
+msgid "Add widgets here."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1508
+msgid ""
+"Add your custom JavaScript code here (without <script> tags). The code will "
+"be inserted via the wp_footer hook."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1502
+msgid ""
+"Add your custom JavaScript code here (without <script> tags). The code will "
+"be inserted via the wp_head hook."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1295
+msgid ""
+"After updating the CPT options, go to Settings > Permalinks and save your "
+"changes."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:573
+msgid "All Heading Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1379
+msgid "Alumni"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:363
+msgid "Animate Border Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:354
+msgid "Animate Circle Color"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:218
+msgid "Are you sure you want to deactivate?"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1623
+msgid "Arimo"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1567
+msgid "Arrow Down"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1566
+msgid "Arrow Left"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1570
+msgid "Arrow Left Up"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1565
+msgid "Arrow Right"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1569
+msgid "Arrow Right Up"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1568
+msgid "Arrow Up"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1597
+msgid "Arvo"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1136
+#: includes/customizer/class-customizer.php:1232
+msgid "Author"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:304
+#: includes/customizer/class-customizer.php:1074
+msgid "Auto"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:177
+msgid "Back To Top"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:271
+#: includes/customizer/class-customizer.php:391
+#: includes/customizer/class-customizer.php:948
+#: includes/customizer/class-customizer.php:1001
+#: includes/customizer/class-customizer.php:1033
+msgid "Background Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:964
+msgid "Background Color (Hover)"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:399
+msgid "Background Color(Hover)"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:277
+#: includes/customizer/class-customizer.php:1041
+msgid "Background Image"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:282
+#: includes/customizer/class-customizer.php:300
+#: includes/customizer/class-customizer.php:1049
+#: includes/customizer/class-customizer.php:1070
+msgid "Background Position"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:312
+#: includes/customizer/class-customizer.php:1085
+msgid "Background Repeat"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1615
+msgid "Barlow"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1625
+msgid "Bitter"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:157
+msgid "Blog"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:217
+msgid "Blog Archive"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1107
+msgid "Blog Archive Title"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:222
+msgid "Blog Details"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:266
+msgid "Body Background"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:477
+msgid "Body Text Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:532
+msgid "Body Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:499
+msgid "Border Color"
+msgstr ""
+
+#: includes/customizer/control/class-dimensions-control.php:30
+msgid "Bottom"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:292
+#: includes/customizer/class-customizer.php:1059
+msgid "Bottom Center"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:293
+#: includes/customizer/class-customizer.php:1060
+msgid "Bottom Left"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:294
+#: includes/customizer/class-customizer.php:1061
+msgid "Bottom Right"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:192
+msgid "Branding"
+msgstr ""
+
+#: includes/tgm/required-plugin.php:41
+msgid "Breadcrumb NavXT"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:197
+msgid "Button"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:896
+#: template-parts/header/button.php:33
+msgid "Button Icon"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:918
+msgid "Button Icon Direction"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:932
+msgid "Button Style"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:878
+msgid "Button Text"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1447
+msgid "Button text"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:887
+msgid "Button URL"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1608
+msgid "Cabin"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1394
+msgid "Career"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1135
+#: includes/customizer/class-customizer.php:1231
+msgid "Category"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1359
+#: includes/customizer/class-customizer.php:1374
+#: includes/customizer/class-customizer.php:1389
+#: includes/customizer/class-customizer.php:1404
+#: includes/customizer/class-customizer.php:1419
+msgid "Category Taxonomy Slug"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:286
+#: includes/customizer/class-customizer.php:1053
+msgid "Center Center"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:287
+#: includes/customizer/class-customizer.php:1054
+msgid "Center Left"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:288
+#: includes/customizer/class-customizer.php:1055
+msgid "Center Right"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1121
+msgid "Choose a sidebar layout for the blog archive page."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1217
+msgid "Choose a sidebar layout for the blog details page."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:423
+msgid "Circle Border Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:431
+msgid "Circle Border Color(Hover)"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:182
+#: includes/customizer/class-customizer.php:940
+msgid "Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:147
+msgid "Color & Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:956
+msgid "Color (Hover)"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1593
+msgid "Comfortaa"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1138
+#: includes/customizer/class-customizer.php:1234
+msgid "Comments"
+msgstr ""
+
+#: includes/classes/class-template-tags.php:225
+msgid "Comments "
+msgstr ""
+
+#: comments.php:29
+msgid "Comments (%)"
+msgstr ""
+
+#: comments.php:27
+msgid "Comments (0)"
+msgstr ""
+
+#: comments.php:28
+msgid "Comments (1)"
+msgstr ""
+
+#: comments.php:48
+msgid "Comments are closed."
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:358
+msgid "Connection error. Please try again."
+msgstr ""
+
+#: includes/tgm/required-plugin.php:51
+msgid "Contact Form 7"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:306
+#: includes/customizer/class-customizer.php:1076
+msgid "Contain"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:254
+msgid "Container Width"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:985
+msgid "Copyright Text"
+msgstr ""
+
+#: template-parts/footer.php:15
+#, php-format
+msgid "Copyright © %s. All rights reserved."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:987
+msgid "Copyright © 2026. All rights reserved."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:305
+#: includes/customizer/class-customizer.php:1075
+msgid "Cover"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1564
+msgid "Custom"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:906
+msgid "Custom Icon"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:227
+#: includes/customizer/class-customizer.php:1293
+msgid "Custom Post Type"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:242
+msgid "Custom Scripts"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1137
+#: includes/customizer/class-customizer.php:1233
+msgid "Date"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:219
+msgid "Deactivate License"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1563
+#: includes/customizer/class-customizer.php:1584
+msgid "Default"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1309
+msgid "Department"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:975
+msgid "Display button on panel"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1166
+#: includes/customizer/class-customizer.php:1262
+msgid "Display first category only?"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1577
+msgid "Download"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1595
+msgid "Droid Sans"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1627
+msgid "Droid Serif"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1598
+msgid "EB Garamond"
+msgstr ""
+
+#: includes/tgm/required-plugin.php:15
+msgid "Elementor"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:159
+msgid "Email"
+msgstr ""
+
+#: comments.php:62
+msgid "Email *"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:125
+#: includes/licensing/class-theme-licenser.php:194
+msgid "Email Address"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:298
+msgid "Email is required"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:103
+msgid "Enter your purchase code to unlock all features and receive updates."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1409
+msgid "Event"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1181
+msgid "Excerpt Word Count"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1299
+msgid "Faculty"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1334
+msgid "Faculty Member"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1622
+msgid "Fira Sans"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1610
+msgid "Fjalla One"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:560
+#: includes/customizer/class-customizer.php:630
+#: includes/customizer/class-customizer.php:671
+#: includes/customizer/class-customizer.php:712
+#: includes/customizer/class-customizer.php:753
+#: includes/customizer/class-customizer.php:794
+#: includes/customizer/class-customizer.php:835
+msgid "Font Size (PX)"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:544
+#: includes/customizer/class-customizer.php:585
+#: includes/customizer/class-customizer.php:614
+#: includes/customizer/class-customizer.php:655
+#: includes/customizer/class-customizer.php:696
+#: includes/customizer/class-customizer.php:737
+#: includes/customizer/class-customizer.php:778
+#: includes/customizer/class-customizer.php:819
+msgid "Font Weight"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:207
+msgid "Footer"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:991
+msgid "Footer Styling"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:455
+#: includes/customizer/class-customizer.php:471
+msgid "Foreground Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1611
+msgid "Francois One"
+msgstr ""
+
+#: comments.php:61
+msgid "Full Name *"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1576
+msgid "Gear"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:142
+msgid "General"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:880
+#: template-parts/header/button.php:12
+msgid "Get a Quote"
+msgstr ""
+
+#: template-parts/content/content-none.php:18
+msgid "Get started here"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1449
+#: template-parts/content/content-404.php:15
+msgid "Go to Home"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:602
+msgid "H1 Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:643
+msgid "H2 Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:684
+msgid "H3 Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:725
+msgid "H4 Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:766
+msgid "H5 Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:807
+msgid "H6 Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:152
+msgid "Header"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:488
+msgid "Heading Color"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://rstheme.com/"
+msgstr ""
+
+#. URI of the theme
+msgid "https://univet.rstheme.com/"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:407
+msgid "Icon Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:415
+msgid "Icon Color(Hover)"
+msgstr ""
+
+#: includes/ocdi/class-ocdi-config.php:30
+msgid ""
+"Import any of the demo sites below. This feature is recommended for fresh "
+"installations. Please do not refresh the page while the demo data is being "
+"imported."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1591
+msgid "Inter"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:370
+msgid "Invalid license key"
+msgstr ""
+
+#: template-parts/content/content-none.php:28
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1616
+msgid "Josefin Sans"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1613
+msgid "Jost"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1506
+msgid "Js Code(Footer)"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1500
+msgid "Js Code(Head)"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1618
+msgid "Kanit"
+msgstr ""
+
+#: searchform.php:18
+msgctxt "label"
+msgid "Enter your keyword"
+msgstr ""
+
+#: includes/classes/class-theme-helper.php:105
+#: includes/customizer/class-customizer.php:1109
+msgid "Latest News"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1596
+msgid "Lato"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:167
+msgid "Layout"
+msgstr ""
+
+#: comments.php:57
+msgid "Leave a Comment"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:922
+#: includes/customizer/control/class-dimensions-control.php:31
+msgid "Left"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1116
+#: includes/customizer/class-customizer.php:1212
+msgid "Left Sidebar"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1329
+msgid "Level Taxonomy Title"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1619
+msgid "Libre Baskerville"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:307
+msgid "License activated successfully!"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:102
+msgid "License Activation"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:330
+msgid "License deactivated"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:566
+#: includes/customizer/class-customizer.php:636
+#: includes/customizer/class-customizer.php:677
+#: includes/customizer/class-customizer.php:718
+#: includes/customizer/class-customizer.php:759
+#: includes/customizer/class-customizer.php:800
+#: includes/customizer/class-customizer.php:841
+msgid "Line Height (EM)"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1571
+msgid "Link"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1641
+msgid "Livvic"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1573
+msgid "Login"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1574
+msgid "Logout"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1600
+msgid "Lora"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1635
+msgid "Maitree"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1602
+msgid "Merriweather"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1441
+msgid "Message"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1132
+#: includes/customizer/class-customizer.php:1228
+msgid "Meta Items"
+msgstr ""
+
+#: includes/classes/class-theme-setup.php:92
+msgid "Mobile Menu"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1589
+msgid "Montserrat"
+msgstr ""
+
+#: includes/classes/class-template-tags.php:148
+msgid "Next Post"
+msgstr ""
+
+#: includes/customizer/control/class-switcher-control.php:17
+msgid "No"
+msgstr ""
+
+#: template-parts/header.php:55
+msgid "No menu assigned. Please go to Appearance > Menus and set a menu."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:319
+#: includes/customizer/class-customizer.php:1092
+msgid "No Repeat"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1118
+#: includes/customizer/class-customizer.php:1214
+msgid "No Sidebar"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1562
+msgid "None"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:164
+msgid "Not set - Please refresh your license below"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:524
+msgid "Note:"
+msgstr ""
+
+#: template-parts/content/content-none.php:12
+msgid "Nothing Found"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1349
+msgid "Notice"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1599
+msgid "Noto Sans"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1590
+msgid "Nunito Sans"
+msgstr ""
+
+#: includes/tgm/required-plugin.php:46
+msgid "One Click Demo Import"
+msgstr ""
+
+#: template-parts/content/content-404.php:13
+msgid "Oops! Nothing Was Found"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1437
+msgid "Oops! Nothing Was Found!"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1586
+msgid "Open Sans"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1629
+msgid "Open Sans Condensed"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1609
+msgid "Oranienbaum"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1587
+msgid "Oswald"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1634
+msgid "Outfit"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1637
+msgid "Oxanium"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1603
+msgid "Oxygen"
+msgstr ""
+
+#: includes/classes/class-theme-helper.php:118
+msgid "Page Not Found"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:212
+#: includes/customizer/class-customizer.php:1010
+msgid "Page Title"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1025
+msgid "Page Title Style"
+msgstr ""
+
+#: template-parts/content/content-page.php:16
+msgid "Pages:"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:450
+#: includes/customizer/class-customizer.php:466
+#: includes/customizer/class-customizer.php:482
+#: includes/customizer/class-customizer.php:493
+#: includes/customizer/class-customizer.php:504
+#: includes/customizer/class-customizer.php:515
+msgid "Pick Color"
+msgstr ""
+
+#: searchform.php:15
+msgctxt "placeholder"
+msgid "Enter your keywords.."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1588
+msgid "Playfair Display"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:237
+msgid "Please activate your purchase code to unlock all features."
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:172
+msgid "Please add your email address to complete your license registration."
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:253
+msgid ""
+"Please add your email address with purchase code for getting update "
+"notification."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:526
+msgid ""
+"Please set your typography using Elementor’s Site Settings. This ensures "
+"better responsive control across all devices"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1575
+msgid "Plus"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1620
+msgid "Plus Jakarta Sans"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1601
+msgid "Poppins"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1277
+msgid "Post Author"
+msgstr ""
+
+#: comments.php:68
+msgid "Post Comment"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1175
+msgid "Post Excerpt"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1283
+msgid "Post Navigation"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:172
+msgid "Preloader"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:337
+msgid "Preloader Image"
+msgstr ""
+
+#: includes/classes/class-template-tags.php:146
+msgid "Prev Post"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:444
+msgid "Primary Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:856
+msgid "Primary Logo"
+msgstr ""
+
+#: includes/classes/class-theme-setup.php:91
+msgid "Primary Menu"
+msgstr ""
+
+#: includes/classes/class-theme-setup.php:78
+msgid "Primary Sidebar"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1457
+#: includes/customizer/class-customizer.php:1482
+msgid "Products per page"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1464
+#: includes/customizer/class-customizer.php:1489
+msgid "Products per row"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1319
+msgid "Program"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1605
+msgid "PT Sans"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1606
+msgid "PT Sans Narrow"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1604
+msgid "PT Serif"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1607
+msgid "Public Sans"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:109
+#: includes/licensing/class-theme-licenser.php:155
+#: includes/licensing/class-theme-licenser.php:178
+msgid "Purchase Code"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:293
+msgid "Purchase Code is required"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1592
+msgid "Rajdhani"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1594
+msgid "Raleway"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1198
+#: template-parts/content/content.php:16
+msgid "Read More"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1190
+msgid "Read More Button"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1196
+msgid "Read More Text"
+msgstr ""
+
+#: template-parts/content/content-none.php:16
+msgid "Ready to publish your first post?."
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:134
+#: includes/licensing/class-theme-licenser.php:203
+msgid "Receive update notifications"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:205
+msgid "Refresh License"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:171
+msgid "Refresh Your License"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1471
+msgid "Related Products"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:316
+#: includes/customizer/class-customizer.php:1089
+msgid "Repeat"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:317
+#: includes/customizer/class-customizer.php:1090
+msgid "Repeat X"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:318
+#: includes/customizer/class-customizer.php:1091
+msgid "Repeat Y"
+msgstr ""
+
+#: includes/classes/class-comment-walker.php:73
+msgid "Reply"
+msgstr ""
+
+#: includes/tgm/required-plugin.php:78 includes/tgm/required-plugin.php:79
+msgid "Required Plugins"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1364
+msgid "Research"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:921
+#: includes/customizer/control/class-dimensions-control.php:29
+msgid "Right"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1117
+#: includes/customizer/class-customizer.php:1213
+msgid "Right Sidebar"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1628
+msgid "Roboto"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1630
+msgid "Roboto Condensed"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1631
+msgid "Roboto Slab"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1633
+msgid "Rokkitt"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1344
+msgid "Role Taxonomy Slug"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:321
+#: includes/customizer/class-customizer.php:1094
+msgid "Round"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1639
+msgid "Rozha One"
+msgstr ""
+
+#: includes/tgm/required-plugin.php:20
+msgid "RS Template Builder"
+msgstr ""
+
+#. Author of the theme
+msgid "RSTheme"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1612
+msgid "Rubik"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1636
+msgid "Saira Condensed"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1621
+msgid "Sarabun"
+msgstr ""
+
+#: includes/classes/class-theme-helper.php:107
+msgid "Search Results for: "
+msgstr ""
+
+#: includes/customizer/class-customizer.php:461
+msgid "Secondary Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:862
+msgid "Secondary Logo"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:537
+#: includes/customizer/class-customizer.php:578
+#: includes/customizer/class-customizer.php:607
+#: includes/customizer/class-customizer.php:648
+#: includes/customizer/class-customizer.php:689
+#: includes/customizer/class-customizer.php:730
+#: includes/customizer/class-customizer.php:771
+#: includes/customizer/class-customizer.php:812
+msgid "Select Font"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1141
+msgid "Select the post meta you want to display on the blog archive page."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1237
+msgid "Select the post meta you want to display on the blog details page."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:267
+msgid "Set the <body> background."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:510
+msgid "Shade Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:385
+msgid "Show Back to Top"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1016
+msgid "Show Breadcrumb"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:872
+msgid "Show Button"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1157
+#: includes/customizer/class-customizer.php:1253
+msgid "Show Meta Divider"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1148
+#: includes/customizer/class-customizer.php:1244
+msgid "Show Meta Icon"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1458
+#: includes/customizer/class-customizer.php:1484
+msgid "Show number of products per page"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1465
+#: includes/customizer/class-customizer.php:1490
+msgid "Show number of products per row"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1128
+msgid "Show or hide post meta on the blog archive page."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1224
+msgid "Show or hide post meta on the blog details page."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1125
+#: includes/customizer/class-customizer.php:1221
+msgid "Show Post Meta"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1271
+msgid "Show Post Tags"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:331
+msgid "Show Preloader"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1476
+msgid "Show Related Products"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1113
+#: includes/customizer/class-customizer.php:1209
+msgid "Sidebar"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:256
+msgid "Site default container width"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:852
+msgid "Site Logo"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:202
+msgid "Slide Panel (Mobile)"
+msgstr ""
+
+#: includes/tgm/required-plugin.php:34
+msgid "Slider Revolution"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1304
+#: includes/customizer/class-customizer.php:1314
+#: includes/customizer/class-customizer.php:1324
+#: includes/customizer/class-customizer.php:1339
+#: includes/customizer/class-customizer.php:1354
+#: includes/customizer/class-customizer.php:1369
+#: includes/customizer/class-customizer.php:1384
+#: includes/customizer/class-customizer.php:1399
+#: includes/customizer/class-customizer.php:1414
+msgid "Slug"
+msgstr ""
+
+#: template-parts/content/content-none.php:23
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1638
+msgid "Source Code Pro"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:320
+#: includes/customizer/class-customizer.php:1093
+msgid "Space"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1585
+msgid "Space Grotesk"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:151
+msgid "Status"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:347
+msgid "Style"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1435
+msgid "Subtitle"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1614
+msgid "Suranna"
+msgstr ""
+
+#: includes/classes/class-template-tags.php:71
+msgid "Tags:"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1617
+msgid "Teko"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:996
+msgid "Text Color"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1443
+#: template-parts/content/content-404.php:14
+msgid "The page you are looking for does not exist or has been moved"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1428
+msgid "title"
+msgstr ""
+
+#: includes/customizer/control/class-dimensions-control.php:28
+msgid "Top"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:289
+#: includes/customizer/class-customizer.php:1056
+msgid "Top Center"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:290
+#: includes/customizer/class-customizer.php:1057
+msgid "Top Left"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:291
+#: includes/customizer/class-customizer.php:1058
+msgid "Top Right"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:187
+msgid "Typography"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1624
+msgid "Ubuntu"
+msgstr ""
+
+#: includes/tgm/required-plugin.php:57
+msgid "Ultimate Data Table Addon For Elementor"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:278
+#: includes/licensing/class-theme-licenser.php:319
+msgid "Unauthorized"
+msgstr ""
+
+#. Name of the theme
+msgid "Univet"
+msgstr ""
+
+#: includes/tgm/required-plugin.php:27
+msgid "Univet Addons"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:44
+msgid "Univet Options"
+msgstr ""
+
+#. Description of the theme
+msgid "Univet – University and Education WordPress Theme"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:295
+#: includes/customizer/class-customizer.php:307
+#: includes/customizer/class-customizer.php:322
+#: includes/customizer/class-customizer.php:1062
+#: includes/customizer/class-customizer.php:1077
+#: includes/customizer/class-customizer.php:1095
+msgid "Unset"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:255
+msgid "Update License"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1578
+msgid "Upload"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1640
+msgid "Urbanist"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1572
+msgid "User"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:222
+msgid "View Documentation"
+msgstr ""
+
+#: template-parts/content/content.php:58
+msgid "View Product"
+msgstr ""
+
+#: comments.php:63
+msgid "Website"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:82
+#, php-format
+msgid "Welcome to %s"
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:120
+#: includes/licensing/class-theme-licenser.php:189
+msgid "Where to find your purchase code?"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:237
+msgid "Woocommerce"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:372
+msgid "Wrapper Background Color"
+msgstr ""
+
+#: comments.php:66
+msgid "Write Comment"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1632
+msgid "Yanone Kaffeesatz"
+msgstr ""
+
+#: includes/customizer/class-customizer.php:1626
+msgid "Yantramanav"
+msgstr ""
+
+#: includes/customizer/control/class-switcher-control.php:16
+msgid "Yes"
+msgstr ""
+
+#: includes/classes/class-comment-walker.php:65
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: includes/licensing/class-theme-licenser.php:147
+msgid "Your License"
+msgstr ""

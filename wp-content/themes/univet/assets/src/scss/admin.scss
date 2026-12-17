@@ -1,0 +1,224 @@
+/**
+ * Theme License Part
+ */
+.rstheme-welcome-page {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 4px 0 30px 10px rgb(0 0 0 / 2%);
+
+    .welcome-title {
+        position: relative;
+        font-size: 26px;
+        line-height: 1.25;
+        margin: 0 0 30px;
+        padding: 0 0 30px;
+        text-align: center;
+
+        &::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            width: 100px;
+            height: 2px;
+            background-color: #034EA2;
+            transform: translateX(-50%);
+        }
+    }
+}
+
+.rstheme-form-wrapper {
+    h3 {
+        margin: 0 0 10px;
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 16px;
+        margin: 0;
+        display: block;
+    }
+
+    form {
+        margin-top: 20px;
+    }
+
+    .input-field {
+        margin-bottom: 20px;
+
+        label {
+            font: {
+                size: 16px;
+                weight: 500;
+            }
+            display: block;
+            color: #1d2327;
+            cursor: pointer;
+            margin-bottom: 5px;
+        }
+
+        input {
+            width: 100%;
+            height: 50px;
+            padding: 0 15px;
+            border: 1px solid #e5e5e5;
+            border-radius: 5px;
+            font-size: 15px;
+            transition: 0.3s;
+
+            &:focus {
+                outline: none;
+                box-shadow: none;
+                border-color: #034EA2;
+            }
+        }
+
+        span {
+            font-size: 15px;
+            display: block;
+            margin: 8px 0 0;
+        }
+    }
+
+    .submit {
+        padding: 0;
+    }
+
+    .button {
+        width: 100%;
+        padding: 15px 25px;
+        text-align: center;
+        font-size: 15px;
+        font-weight: 500;
+        transition: 0.3s;
+        line-height: 1;
+        border-radius: 5px;
+        background-color: #034EA2;
+        color: #fff;
+
+        &:focus {
+            outline: none;
+            box-shadow: none;
+        }
+    }
+
+    .refresh-from,
+    .deactivate-form {
+        margin-top: 30px;
+        padding-top: 25px;
+        border-top: 1px solid #e5e5e5;
+    }
+
+    .refresh-from {
+        h3 {
+            font-size: 18px;
+        }
+    }
+
+    .buttons-wrapper {
+        display: flex;
+        gap: 10px;
+
+        .deactivate-button {
+            background-color: #FD0304;
+            border-color: #FD0304;
+        }
+
+        .document-button {
+            background-color: #002DCE;
+            border-color: #002DCE;
+        }
+    }
+
+    .license-info-list {
+        margin: 25px 0 0;
+        padding: 20px;
+        list-style: none;
+        background-color: #f7f7f7;
+        border-radius: 5px;
+
+        li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+
+            &:last-child {
+                margin: 0;
+            }
+        }
+
+        .info-title {
+            flex: 0 0 180px;
+        }
+
+        .info-value {
+            font-weight: 500;
+        }
+
+        .status {
+            position: relative;
+            color: #008000;
+            padding-left: 10px;
+
+            &::before {
+                position: absolute;
+                content: "";
+                left: 0;
+                top: 52%;
+                transform: translateY(-50%);
+                width: 5px;
+                height: 5px;
+                background-color: #008000;
+                border-radius: 50%;
+            }
+        }
+
+        .email-no-set {
+            color: #FD0304;
+        }
+    }
+}
+
+/**
+ * OCDI Page
+ */
+.ocdi__theme-about {
+    display: none;
+}
+
+.ocdi__intro-text {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    padding: 30px;
+    background: #fff;
+    margin: 0 0 30px;
+    border-left: 3px solid #002DCE;
+}
+
+@media (min-width: 1366px) {
+    .ocdi__gl-item {
+        flex: 0 0 calc(25% - 30px);
+    }
+}
+
+.ocdi-install-plugins-content-content {
+    .plugin-item {
+        &.plugin-item-wpforms-lite,
+        &.plugin-item-all-in-one-seo-pack,
+        &.plugin-item-google-analytics-for-wordpress,
+        &.plugin-item-coming-soon,
+        &.plugin-item-instagram-feed,
+        &.plugin-item-wp-mail-smtp {
+            display: none;
+        }
+    }
+
+    .ocdi-content-notice--warning {
+        display: none;
+    }
+}

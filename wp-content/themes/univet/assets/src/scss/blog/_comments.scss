@@ -1,0 +1,260 @@
+@use "../abstracts/mixins" as *;
+
+/** ===== Comments Template ===== **/
+.comments-area {
+    margin-top: 70px;
+
+    .comments-title {
+        font-size: 30px;
+    }
+
+    .comment-respond {
+        padding: 50px;
+        border-radius: 7px;
+        background-color: var(--whiteColor);
+
+        @include respond-below(md) {
+            padding: 30px;
+        }
+
+        .comment-reply-title {
+            font-size: 24px;
+            margin: 0 0 10px;
+
+            @include respond-below(md) {
+                font-size: 20px;
+            }
+
+            small {
+                font-size: 60%;
+                margin-inline-start: 10px;
+            }
+        }
+
+        input:not([type="submit"]),
+        textarea {
+            border: 0 solid #1F1F1F1A;
+            border-bottom-width: 1px;
+            border-radius: 0;
+            padding: 0 0 15px;
+            height: auto;
+            background-color: transparent;
+
+            &:focus {
+                border-color: var(--primaryColor);
+            }
+        }
+
+        textarea {
+            height: 120px;
+        }
+
+        input[type="checkbox"] {
+            height: 18px;
+            width: 18px;
+        }
+
+        .comment-notes,
+        .logged-in-as {
+            font-size: 15px;
+        }
+
+        .logged-in-as {
+            margin-bottom: 30px;
+        }
+
+        form {
+            display: flex;
+            flex-wrap: wrap;
+            line-height: 1.8;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        .comment-notes {
+            order: -3;
+            display: block;
+            margin-bottom: 30px;
+            width: 100%;
+
+            .required-field-message {
+                font-weight: 500;
+            }
+        }
+
+        .comment-form-comment,
+        .comment-form-url,
+        .comment-form-author,
+        .comment-form-email {
+            margin-bottom: 30px;
+        }
+
+        .comment-form-comment,
+        .comment-form-url,
+        .comment-form-cookies-consent {
+            flex: 0 0 100%;
+        }
+
+        .comment-form-author,
+        .comment-form-email {
+            flex: 0 0 50%;
+            order: -2;
+
+            @include respond-below(sm) {
+                flex: 0 0 100%;
+            }
+        }
+
+        .comment-form-url {
+            order: -1;
+        }
+
+        .comment-form-author {
+            padding-inline-end: 10px;
+
+            @include respond-below(sm) {
+                padding-inline-end: 0;
+            }
+        }
+
+        .comment-form-email {
+            padding-inline-start: 10px;
+
+            @include respond-below(sm) {
+                padding-inline-start: 0;
+            }
+        }
+
+        .comment-form-cookies-consent {
+            display: flex;
+            align-items: center;
+
+            label {
+                color: var(--bodyColor);
+                font: {
+                    size: 16px;
+                    weight: 400;
+                }
+                line-height: 1.6;
+                margin: 0;
+                margin-inline-start: 10px;
+            }
+        }
+
+        .form-submit {
+            margin-top: 30px;
+        }
+    }
+
+    .comment-list {
+        margin: 0 0 30px;
+        padding: 0;
+        list-style: none;
+        line-height: 1;
+
+        li {
+            margin: 0 0 50px;
+        }
+
+        .children {
+            margin: 50px 0 0;
+            padding: 0;
+            padding-inline-start: 35px;
+            list-style: none;
+        }
+
+        .comment-respond {
+            margin-top: 40px;
+        }
+
+        .comment-body {
+            display: flex;
+            gap: 35px;
+
+            @include respond-below(md) {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .comment-avatar {
+                flex: 0 0 auto;
+
+                img {
+                    border-radius: 50%;
+                }
+            }
+
+            .comment-content {
+                flex-grow: 1;
+                position: relative;
+                z-index: 1;
+
+                img {
+                    margin: 15px 0;
+                }
+
+                li {
+                    margin-bottom: 10px;
+                    padding: 0;
+                    border: none;
+                }
+
+                .name {
+                    font-size: 18px;
+                    text-transform: capitalize;
+                    margin: 0 0 15px;
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+
+                    @include respond-below(sm) {
+                        flex-direction: column;
+                        align-items: flex-start;
+                        gap: 12px;
+                    }
+
+                    .date {
+                        font-size: 16px;
+                        font-weight: 400;
+                        color: var(--bodyColor);
+                        margin: 0;
+                    }
+                }
+
+                .comment-text {
+                    font-size: 16px;
+                    line-height: 1.8;
+
+                    p:last-of-type {
+                        margin: 0;
+                    }
+                }
+
+                .comment-reply-link {
+                    margin-top: 20px;
+                    font-size: 16px;
+                    font-weight: 600;
+
+                    i {
+                        margin-left: 8px;
+                    }
+
+                    &:hover {
+                        color: var(--primaryColor);
+                    }
+                }
+            }
+        }
+    }
+
+    .no-comments {
+        margin: 0;
+        font: {
+            size: 18px;
+            weight: 600;
+        }
+        color: var(--titleColor);
+    }
+}

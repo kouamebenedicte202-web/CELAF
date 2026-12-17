@@ -1,0 +1,139 @@
+// Nested Panel
+.in-sub-panel #customize-theme-controls .customize-pane-child.current-panel-parent,
+#customize-theme-controls .customize-pane-child.current-section-parent {
+    transform: translateX(-100%);
+}
+.customize-control {
+    margin-bottom: 8px;
+}
+
+// Switcher Control
+.rs-switcher-control {
+    .rs-switch-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .rs-switch-label {
+            color: #50575e;
+            font-weight: 500;
+        }
+    }
+    .rs-switch {
+        position: relative;
+        display: inline-block;
+        width: 50px;
+        height: 24px;
+
+        input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        label {
+            position: absolute;
+            cursor: pointer;
+            background-color: #ccc;
+            border-radius: 34px;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            transition: background-color 0.2s;
+
+            &::before {
+                content: "";
+                position: absolute;
+                left: 4px;
+                top: 4px;
+                width: 16px;
+                height: 16px;
+                background-color: white;
+                border-radius: 50%;
+                transition: transform 0.2s;
+            }
+        }
+        input:checked + label {
+            background-color: #007cba;
+        }
+        input:checked + label:before {
+            transform: translateX(26px);
+        }
+    }
+}
+
+// Heading Control
+.customize-control-rs-heading {
+    .customize-control-title {
+        margin: 0;
+        font-weight: 700;
+    }
+    &.separator-before {
+        border-top: 1px solid #dcdcde;
+        padding-top: 10px;
+        margin-top: 10px;
+    }
+    &.separator-after {
+        border-bottom: 1px solid #dcdcde;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+    }
+    &.separator-both {
+        border-top: 1px solid #dcdcde;
+        border-bottom: 1px solid #dcdcde;
+        padding: 10px 0;
+        margin: 10px 0;
+    }
+}
+
+// Dimension Control
+.rs-dimensions-control {
+    .dimensions-wrapper {
+        display: flex;
+        gap: 5px;
+        margin-top: 8px;
+
+        input {
+            width: 100%;
+            padding: 5px 8px;
+        }
+    }
+}
+
+// Sortable Control
+.rs-sortable-control {
+    ul.sortable {
+        padding: 10px;
+        background: #fff;
+        margin-top: 10px;
+        border-radius: 5px;
+
+        li {
+            padding: 5px 10px;
+            border: 1px solid #000;
+            background: #fff;
+            cursor: move;
+            border-radius: 4px;
+
+            .dashicons {
+                &.dashicons-menu {
+                    float: right;
+                }
+                &.visibility {
+                    position: relative;
+                    z-index: 2;
+                    margin-right: 10px;
+                    cursor: pointer;
+                }
+            }
+            &.invisible {
+                color: #C6C4C4;
+                border: 1px solid #C6C4C4;
+
+                .dashicons.visibility {
+                    color: #C6C4C4;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,108 @@
+@use "sass:map";
+@use "variables";
+
+// Positioning
+@mixin poLT($left, $top: $left) {
+    position: absolute;
+    left: $left;
+    top: $top;
+}
+
+@mixin poLB($left, $bottom: $left) {
+    position: absolute;
+    left: $left;
+    bottom: $bottom;
+}
+
+@mixin poRT($right, $top: $right) {
+    position: absolute;
+    right: $right;
+    top: $top;
+}
+
+@mixin poRB($right, $bottom: $right) {
+    position: absolute;
+    right: $right;
+    bottom: $bottom;
+}
+
+@mixin tt($x, $y) {
+    transform: translate($x, $y);
+}
+
+// Mixing for Size
+@mixin size($width, $height: $width) {
+    width: $width;
+    height: $height;
+}
+
+@mixin createBox($width, $height, $circle: false, $inline-flex: true) {
+    @if $inline-flex {
+        display: inline-flex;
+    } @else {
+        display: flex;
+    }
+    align-items: center;
+    justify-content: center;
+    width: $width;
+    height: $height;
+
+    @if $circle {
+        border-radius: 50%;
+    }
+}
+
+// Mixing for clearfix
+@mixin clearfix() {
+    &:after {
+        display: block;
+        clear: both;
+        content: "";
+    }
+}
+
+// Respond above.
+@mixin respond-above($breakpoint) {
+    @if map.has-key(variables.$breakpoints, $breakpoint) {
+        $breakpoint-value: map.get(variables.$breakpoints, $breakpoint);
+
+        @media only screen and (min-width: $breakpoint-value) {
+            @content;
+        }
+    } @else {
+        @warn 'Invalid breakpoint: #{$breakpoint}.';
+    }
+}
+
+// Respond Below
+@mixin respond-below($breakpoint) {
+    @if map.has-key(variables.$breakpoints, $breakpoint) {
+        $breakpoint-value: map.get(variables.$breakpoints, $breakpoint);
+
+        @media only screen and (max-width: ($breakpoint-value - 1)) {
+            @content;
+        }
+    } @else {
+        @warn 'Invalid breakpoint: #{$breakpoint}.';
+    }
+}
+
+// Respond Between
+@mixin respond-between($lower, $upper) {
+    @if map.has-key(variables.$breakpoints, $lower) and map.has-key(variables.$breakpoints, $upper) {
+        $lower-breakpoint: map.get(variables.$breakpoints, $lower);
+        $upper-breakpoint: map.get(variables.$breakpoints, $upper);
+
+        @media only screen and (min-width: $lower-breakpoint) and (max-width: ($upper-breakpoint - 1)) {
+            @content;
+        }
+    } @else {
+        @if (map.has-key(variables.$breakpoints, $lower) == false) {
+            @warn 'Your lower breakpoint was invalid: #{$lower}.';
+        }
+
+        @if (map.has-key(variables.$breakpoints, $upper) == false) {
+            @warn 'Your upper breakpoint was invalid: #{$upper}.';
+        }
+    }
+}

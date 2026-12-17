@@ -1,0 +1,81 @@
+@use "../abstracts/mixins" as *;
+
+/** ===== Not Found + 404 Page ===== **/
+.not-found-wrapper {
+    .univet-search-form {
+        display: flex;
+
+        input[type=search] {
+            height: 60px;
+            border-radius: 7px 0 0 7px;
+        }
+
+        .search-submit {
+            width: 70px;
+            flex: 0 0 70px;
+            border-radius: 0 7px 7px 0;
+            padding: 0;
+
+            i {
+                margin: 0;
+            }
+        }
+    }
+}
+
+.error-404-content {
+    text-align: center;
+    margin: 0 auto;
+
+    .error-title {
+        font: {
+            size: 220px;
+            weight: 700;
+        }
+        line-height: 0.8;
+        margin: 0 0 50px;
+        letter-spacing: -0.03em;
+
+        @include respond-below(xl) {
+            font-size: 220px;
+        }
+
+        @include respond-below(md) {
+            font-size: 180px;
+        }
+
+        @include respond-below(sm) {
+            font-size: 110px;
+            margin-bottom: 35px;
+        }
+    }
+
+    .error-subtitle {
+        font: {
+            family: var(--titleFont);
+            size: 42px;
+            weight: 600;
+        }
+        line-height: 1.1;
+        color: var(--titleColor);
+
+        @include respond-below(xl) {
+            font-size: 36px;
+        }
+
+        @include respond-below(md) {
+            font-size: 28px;
+            line-height: 1.2;
+        }
+    }
+
+    .error-message {
+        font-size: 18px;
+        line-height: 1.5;
+        margin-bottom: 30px;
+
+        @include respond-below(xl) {
+            font-size: 16px;
+        }
+    }
+}

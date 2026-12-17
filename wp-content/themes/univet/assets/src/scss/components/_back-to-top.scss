@@ -1,0 +1,38 @@
+@use "../abstracts/mixins" as * ;
+
+/** ===== Back to Top ===== **/
+#rs-scroll-to-top {
+    background: red;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999999;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--primaryColor);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    transition: background 0.3s;
+    cursor: pointer;
+    display: none;
+
+    .arrowup {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        color: var(--primaryFgColor);
+        transition: var(--transition);
+    }
+
+    .scrollprogress {
+        width: 100%;
+        height: 100%;
+
+        .progress-circle {
+            transition: stroke-dashoffset 0.5s ease, stroke 0.3s;
+            stroke: var(--primaryFgColor);
+            stroke-dashoffset: var(--rs-page-scroll-progress);
+        }
+    }
+}

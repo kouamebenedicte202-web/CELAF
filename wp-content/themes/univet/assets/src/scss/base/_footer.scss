@@ -1,0 +1,21 @@
+/** ===== Footer ===== **/
+.univet-site-footer {
+    margin-top: auto;
+    position: relative;
+    z-index: 9998;
+    background-color: var(--secondaryColor);
+    padding: 25px 0;
+
+    .univet-container {
+        display: block;
+        margin: 0 auto;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .copyright-text {
+        color: var(--secondaryFgColor);
+        text-align: center;
+        margin: 0;
+    }
+}

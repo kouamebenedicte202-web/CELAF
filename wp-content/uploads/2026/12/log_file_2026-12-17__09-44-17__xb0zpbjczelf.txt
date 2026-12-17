@@ -1,0 +1,154 @@
+
+---Downloaded files---
+The import files for: Red One University were successfully downloaded!
+Initial max execution time = 120
+Files info:
+Site URL = http://localhost/celaf
+Data file = wp-content/uploads/2026/12/demo-content-import-file_2026-12-17__09-44-17.xml
+Widget file = wp-content/uploads/2026/12/demo-widgets-import-file_2026-12-17__09-44-17.json
+Customizer file = wp-content/uploads/2026/12/demo-customizer-import-file_2026-12-17__09-44-17.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+[ERROR] Failed to import "arrow-top-icon-2 1" (Fichier média)
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---ocdi/before_widgets_import---
+
+
+---Importing widgets---
+Primary Sidebar : 
+
+Rechercher - Search - Imported
+Catégories - No Title - Imported
+RS Recent Post Widget - No Title - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/before_widgets_import---
+
+
+---Importing widgets---
+Primary Sidebar : 
+
+Rechercher - Search - Imported
+Catégories - No Title - Imported
+RS Recent Post Widget - No Title - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!

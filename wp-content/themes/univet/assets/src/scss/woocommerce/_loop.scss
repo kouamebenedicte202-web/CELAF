@@ -1,0 +1,230 @@
+@use "../abstracts/mixins" as *;
+
+.woocommerce {
+    ul.products {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0px -15px !important;
+
+        li.product {
+            padding: 0 15px;
+            margin: 0 0 35px;
+            width: 100% !important;
+
+            @media only screen and (min-width: 576px) and (max-width: 1024px) {
+                width: 50% !important
+            }
+
+            @include respond-above(lg) {
+                width: 33.333333% !important
+            }
+        }
+
+        &.columns-1 {
+            li.product {
+                width: 100% !important;
+            }
+        }
+
+        &.columns-2 {
+            li.product {
+                @include respond-above(lg) {
+                    width: 50% !important
+                }
+            }
+        }
+
+        &.columns-3 {
+            li.product {
+                @include respond-above(lg) {
+                    width: 33.333333% !important
+                }
+            }
+        }
+
+        &.columns-4 {
+            li.product {
+                @include respond-above(xl) {
+                    width: 25% !important
+                }
+            }
+        }
+
+        &.columns-5 {
+            li.product {
+                @include respond-above(xxl) {
+                    width: 20% !important
+                }
+            }
+        }
+
+        &.columns-6 {
+            li.product {
+                @include respond-above(xxl) {
+                    width: 16.666666% !important
+                }
+            }
+        }
+
+        .product {
+            .woocommerce-product-inner {
+                position: relative;
+
+                .product-thumbnail {
+                    overflow: hidden;
+                    position: relative;
+                    margin-bottom: 30px;
+                    border-radius: 8px;
+
+                    img {
+                        width: 100%;
+                        transition: 0.3s;
+                        transform: scale(1);
+                    }
+
+                    &::before {
+                        content: "";
+                        position: absolute;
+                        inset: 0;
+                        z-index: 1;
+                        transition: 0.3s;
+                        background: linear-gradient(0deg, var(--primaryColor) 0%, transparent 100%);
+                        visibility: hidden;
+                        opacity: 0;
+                    }
+
+                    .cart-button {
+                        @include poLB(0, 0);
+                        z-index: 2;
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        transition: 0.3s;
+                        visibility: hidden;
+                        opacity: 0;
+
+                        .button,
+                        .wc-forward {
+                            position: relative;
+                            padding: 14px 25px;
+                            font-size: 15px;
+                            line-height: 1;
+                            color: var(--primaryColor);
+                            background-color: var(--primaryFgColor);
+                            border: none;
+                            border-radius: 6px;
+
+                            &:hover {
+                                color: var(--secondaryFgColor);
+                                background-color: var(--secondaryColor);
+                            }
+
+                            &.loading {
+                                opacity: 1;
+                                color: transparent;
+                                background-color: var(--secondaryColor);
+
+                                &::before,
+                                &::after {
+                                    position: absolute;
+                                    inset: 0;
+                                    z-index: 1;
+                                    border-radius: inherit;
+                                    background-color: var(--primaryColor);
+                                }
+
+                                &::after {
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: center;
+                                    content: "\e01c" !important;
+                                    z-index: 2;
+                                    color: var(--secondaryFgColor);
+                                    background-color: transparent;
+                                }
+                            }
+                        }
+
+                        .button.added {
+                            display: none
+                        }
+                    }
+
+                    .onsale {
+                        top: 15px;
+                        right: 15px;
+                    }
+                }
+
+                &:hover {
+                    .product-thumbnail {
+                        img {
+                            transform: scale(1.1)
+                        }
+
+                        &::before,
+                        .cart-button {
+                            opacity: 1;
+                            visibility: visible;
+                        }
+
+                        .cart-button {
+                            bottom: 30px;
+                        }
+                    }
+                }
+
+                .product-content {
+                    position: relative;
+                    text-align: left;
+                    line-height: 1;
+                    display: flex;
+                    align-items: center;
+                    flex-wrap: wrap;
+                    justify-content: space-between;
+                    gap: 12px;
+                }
+
+                .product-title {
+                    font-size: 20px;
+                    margin: 0;
+                }
+
+                .star-rating {
+                    position: relative;
+                    display: inline-flex;
+                    margin: 0;
+                    font-size: 14px;
+                    flex: 0 0 100%;
+
+                    &,
+                    &::before {
+                        color: #FF9900
+                    }
+                }
+
+                .price {
+                    display: block;
+                    color: var(--bodyColor);
+                    font: {
+                        size: 16px;
+                        weight: 500;
+                    }
+                    line-height: 1.25;
+                    margin: 0;
+
+                    del {
+                        text-decoration: line-through;
+                        display: inline-flex;
+                    }
+
+                    ins {
+                        color: var(--bodyColor);
+                        font-weight: inherit;
+                        padding: 0;
+                    }
+                }
+            }
+        }
+    }
+}
